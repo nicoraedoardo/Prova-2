@@ -1,0 +1,49 @@
+body {
+  background: black;
+  margin: 0;
+  height: 100vh;
+  position: relative;
+}
+
+/* Div grigio laterale */
+.overlay {
+  position: absolute;
+  top: 0;
+  right: 0; /* puoi cambiare in right: 0 se vuoi a destra */
+  width: 90%; /* quanto vuoi che sia larga la zona grigia */
+  height: 100%;
+  background: #1c1d22;
+}
+
+.text-area {
+  color: white;
+  margin: 20px;
+}
+
+.text-aline {
+  display: flex; /* elementi in riga */
+  gap: 225px; /* distanza tra gli elementi */
+  color: white;
+  margin: 20px;
+}
+
+.tag {
+  background: gray; /* colore dello sfondo */
+  color: white; /* colore del testo */
+  padding: 8px 16px; /* spazio interno */
+  border-radius: 50px; /* rende la forma rotonda/ovale */
+}
+
+.immagini {
+  display: flex; /* Dispone le immagini in riga */
+  flex-direction: column; /* Puoi cambiare in 'row' se vuoi in orizzontale */
+  gap: 0px; /* Spazio tra le immagini */
+}
+
+.immagini img {
+  width: 7%; /* Larghezza immagine adattata alla colonna */
+  height: auto; /* Mantiene le proporzioni */
+  border-radius: 5px; /* Angoli arrotondati (opzionale) */
+  object-fit: cover; /* Ritaglia se necessario per mantenere proporzioni */
+  margin: 30px;
+}
