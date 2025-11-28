@@ -11,7 +11,7 @@ body {
   top: 0;
   right: 0; /* puoi cambiare in right: 0 se vuoi a destra */
   width: 90%; /* quanto vuoi che sia larga la zona grigia */
-  height: 100%;
+  height: 200%;
   background: #1c1d22;
 }
 
@@ -43,7 +43,7 @@ body {
 .immagini img {
   width: 7%; /* Larghezza immagine adattata alla colonna */
   height: auto; /* Mantiene le proporzioni */
-  border-radius: 5px; /* Angoli arrotondati (opzionale) */
+  border-radius: 20px; /* Angoli arrotondati (opzionale) */
   object-fit: cover; /* Ritaglia se necessario per mantenere proporzioni */
   margin: 30px;
 }
